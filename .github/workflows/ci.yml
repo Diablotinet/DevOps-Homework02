@@ -16,6 +16,6 @@ jobs:
           pip install ruff pytest
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
       - name: Run Ruff
-        run: ruff check app
+        run: ruff check Archive
       - name: Run Tests
-        run: pytest
+        run: pytest Archive/Tests
