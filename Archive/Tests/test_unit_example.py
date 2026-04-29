@@ -8,7 +8,7 @@ from app import is_valid_item
 
 def test_valid_item():
     """Test that non-empty strings are valid."""
-    assert is_valid_item("Buy chololate") is False
+    assert is_valid_item("Buy chololate") is True
 
 
 def test_empty_string():
