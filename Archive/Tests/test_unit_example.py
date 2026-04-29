@@ -25,10 +25,3 @@ def test_non_string():
     """Test that non-strings are invalid."""
     assert is_valid_item(123) is False
     assert is_valid_item(None) is False
-assert False  # Intentional failure to test pre-push hook
-
-assert False  # Intentional failure to test pre-push hook
-
-assert False  # Intentional failure to test pre-push hook
-
-assert False  # Intentional failure to test pre-push hook
